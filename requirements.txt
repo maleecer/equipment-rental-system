@@ -1,0 +1,33 @@
+EQUIPMENT RENTAL SYSTEM 
+===============================
+PROJECT OVERVIEW:
+This is a web-based Equipment Rental Management System built with PHP and MySQL.
+
+REQUIRED SOFTWARE AND TECHNOLOGIES:
+===================================
+
+1. WEB SERVER ENVIRONMENT:
+   - XAMPP (recommended) or LAMP/WAMP stack
+   - Apache Web Server (version 2.4 or higher)
+   - PHP (version 7.4 or higher, 8.0+ recommended)
+   - MySQL Database Server (version 5.7 or higher, 8.0+ recommended)
+
+
+2. DATABASE:
+   - MySQL 5.7+ or MariaDB 10.2+
+   - Database name: equipment_rental_db (configurable)
+   - UTF-8 character set support
+
+3. FRONTEND TECHNOLOGIES:
+   - HTML5
+   - CSS3 (with CSS Variables support)
+   - JavaScript (ES6+)
+   - Font Awesome 6.4.0 (CDN)
+   - Google Fonts - Inter font family (CDN)
+
+4. BROWSER REQUIREMENTS:
+   - Modern web browsers with JavaScript enabled
+   - Chrome 70+, Firefox 65+, Safari 12+, Edge 79+
+   - CSS Grid and Flexbox support
+   - Local Storage support for theme preferences
+

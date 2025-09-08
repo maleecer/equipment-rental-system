@@ -1,0 +1,207 @@
+# ===== PHP EQUIPMENT RENTAL MANAGEMENT SYSTEM GITIGNORE =====
+
+# ===== SENSITIVE CONFIGURATION FILES =====
+# Database connection files (contains passwords)
+config/db_connection.php
+config/config.php
+.env
+.env.local
+.env.production
+
+# ===== PHP SPECIFIC =====
+# Composer dependencies
+/vendor/
+composer.phar
+composer.lock
+
+# PHP error logs
+*.log
+error_log
+php_errors.log
+
+# PHP session files
+/tmp/
+/sessions/
+
+# Cache files
+/cache/
+*.cache
+
+# ===== DATABASE =====
+# Database dumps and backups
+*.sql.backup
+*.sql.bak
+*.dump
+/backups/
+/database_backups/
+
+# Database connection logs
+mysql.log
+mysqli.log
+
+# ===== UPLOADS & USER CONTENT =====
+# User uploaded files
+/uploads/
+/public/uploads/
+/assets/uploads/
+/images/uploads/
+
+# Temporary files
+/temp/
+/tmp/
+*.tmp
+
+# ===== DEVELOPMENT TOOLS =====
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# PHPStorm
+.phpstorm.meta.php
+_ide_helper.php
+
+# Visual Studio Code
+.vscode/settings.json
+.vscode/launch.json
+.vscode/extensions.json
+
+# ===== LOGS AND DEBUG =====
+# Application logs
+/logs/
+*.log
+debug.log
+error.log
+
+# XDebug files
+xdebug.log
+cachegrind.out.*
+
+# ===== PACKAGE MANAGERS =====
+# Node.js (if using for frontend build tools)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# ===== BUILD AND COMPILED FILES =====
+# Compiled CSS/JS (if using preprocessors)
+/public/assets/css/compiled/
+/public/assets/js/compiled/
+*.min.css
+*.min.js
+*.map
+
+# ===== OPERATING SYSTEM =====
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ===== WEB SERVER =====
+# Apache
+.htaccess.backup
+.htpasswd
+
+# Nginx
+nginx.conf.backup
+
+# ===== BACKUP FILES =====
+# Backup files
+*.backup
+*.bak
+*.orig
+*.save
+
+# ===== TESTING =====
+# PHPUnit
+/phpunit.xml
+/phpunit.xml.dist
+/.phpunit.result.cache
+/coverage/
+
+# ===== DOCUMENTATION =====
+# Generated documentation
+/docs/generated/
+/api-docs/
+
+# ===== CUSTOM PROJECT SPECIFIC =====
+# Equipment images (if large files)
+/public/assets/images/equipment/large/
+
+# Reports and exports
+/exports/
+/reports/
+*.pdf
+*.xlsx
+*.csv
+
+# Custom configuration overrides
+config.local.php
+settings.local.php
+
+# ===== SECURITY =====
+# SSL certificates and keys
+*.pem
+*.key
+*.crt
+*.csr
+*.p12
+
+# API keys and secrets
+secrets.php
+api_keys.php
+
+# ===== PERFORMANCE =====
+# Cache directories
+/cache/
+/storage/cache/
+/storage/logs/
+/storage/sessions/
+
+# Compiled views
+/storage/compiled/
+
+# ===== VERSION CONTROL =====
+# Git
+*.orig
+*.rej
+
+# SVN
+.svn/
+
+# ===== EXAMPLES AND SAMPLES =====
+# Keep example files but ignore local copies
+config/db_connection.php.local
+config/config.php.local
+
+# ===== ALLOW IMPORTANT FILES =====
+# Force include important files even if they match patterns above
+!.htaccess
+!config/db_connection.php.example
+!config/config.php.example
+!database_schema.sql
+!README.md
+!LICENSE
+!CONTRIBUTING.md
+
+# ===== END OF GITIGNORE =====

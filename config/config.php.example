@@ -1,0 +1,54 @@
+<?php
+// ===== APPLICATION CONFIGURATION EXAMPLE =====
+// Copy this file to config.php and update with your settings
+
+// ===== DATABASE CONFIGURATION =====
+define('DB_HOST', 'localhost');           // Database server hostname
+define('DB_NAME', 'equipment_rental');    // Database name
+define('DB_USER', 'your_username');       // Replace with your MySQL username
+define('DB_PASS', 'your_password');       // Replace with your MySQL password
+
+// ===== APPLICATION SETTINGS =====
+define('APP_NAME', 'Equipment Rental Management System');
+define('APP_VERSION', '1.0.0');
+define('APP_URL', 'http://localhost:8000'); // Replace with your domain
+
+// ===== TIMEZONE SETTINGS =====
+define('APP_TIMEZONE', 'Asia/Colombo');   // Sri Lanka timezone
+
+// ===== CURRENCY SETTINGS =====
+define('CURRENCY_SYMBOL', 'Rs.');         // Sri Lankan Rupees
+define('CURRENCY_CODE', 'LKR');
+
+// ===== SECURITY SETTINGS =====
+define('SESSION_TIMEOUT', 3600);          // Session timeout in seconds (1 hour)
+define('PASSWORD_MIN_LENGTH', 6);         // Minimum password length
+
+// ===== EMAIL SETTINGS (Optional - for notifications) =====
+define('SMTP_HOST', 'smtp.gmail.com');
+define('SMTP_PORT', 587);
+define('SMTP_USERNAME', 'your-email@gmail.com');
+define('SMTP_PASSWORD', 'your-app-password');
+define('FROM_EMAIL', 'your-email@gmail.com');
+define('FROM_NAME', 'Equipment Rental System');
+
+// ===== FILE UPLOAD SETTINGS =====
+define('UPLOAD_MAX_SIZE', 5 * 1024 * 1024); // 5MB max file size
+define('UPLOAD_ALLOWED_TYPES', 'jpg,jpeg,png,pdf,doc,docx');
+
+// ===== DEBUG SETTINGS =====
+define('DEBUG_MODE', false);              // Set to true for development
+define('SHOW_ERRORS', false);             // Set to true for development
+
+// ===== PAGINATION SETTINGS =====
+define('ITEMS_PER_PAGE', 20);             // Default items per page
+
+if (DEBUG_MODE) {
+    ini_set('display_errors', 1);
+    ini_set('display_startup_errors', 1);
+    error_reporting(E_ALL);
+} else {
+    ini_set('display_errors', 0);
+    error_reporting(0);
+}
+?>
